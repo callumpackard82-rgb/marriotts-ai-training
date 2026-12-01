@@ -122,7 +122,7 @@
       <div class="f know"><h3>Knowledge (optional)</h3><p>Reference files it can draw on — a marking policy, a writing-style guide. <em>Generic documents only.</em></p></div>
       <div class="f beh"><h3>Behaviour rules</h3><p>How it interacts: ask clarifying questions first, always use British English, keep a warm tone.</p></div>
     </div>
-    <div class="note"><strong>The names per tool:</strong> a <strong>Custom GPT</strong> (ChatGPT), a <strong>Gem</strong> (Gemini), a <strong>Project</strong> (Claude), or an <strong>agent</strong> (Copilot). Same idea — saved instructions you reuse and can often share with colleagues.</div>
+    <div class="note"><strong>The names per tool:</strong> a <strong>Plugin</strong> (ChatGPT — replacing Custom GPTs, which retire in December 2026), a <strong>Skill</strong> (Gemini — replacing Gems), a <strong>Project</strong> (Claude), or an <strong>agent</strong> (Copilot). Same idea — saved instructions you reuse and can often share with colleagues. The badges keep changing; the idea doesn't.</div>
   </section>
 
   <section>
@@ -155,9 +155,9 @@
     </div>
     <div class="tabpanel active" id="a_cop"><ul><li>In Copilot this is an <strong>agent</strong>. Simple declarative agents can be made in Copilot, but agents that ground on school SharePoint/Graph data need <strong>Copilot Studio</strong>, which IT must enable (it's metered, off by default).</li><li><strong>Check with IT first</strong> if you want a data-connected agent — and it stays the approved tool for real data.</li></ul></div>
     <div class="tabpanel" id="a_cla"><ul><li>In Claude this is a <strong>Project</strong>: set shared instructions and optionally add knowledge files. Great for a writing-assistant or planning helper.</li></ul></div>
-    <div class="tabpanel" id="a_gpt"><ul><li>In ChatGPT this is a <strong>Custom GPT</strong> — there's a guided builder; paste your instructions and (optionally) upload generic reference files. Can be shared via a link.</li></ul></div>
-    <div class="tabpanel" id="a_gem"><ul><li>In Gemini this is a <strong>Gem</strong>: name it, paste instructions, optionally add knowledge. <strong>Heads-up:</strong> uploaded files in a Gem can expire after about 48 hours — don't rely on them as permanent storage; re-add or keep the source elsewhere.</li></ul></div>
-    <div class="current"><div class="hd">Current as of June 2026</div>Builders and sharing options change regularly, and Copilot agent-building in particular depends on your school's licensing. The four-part recipe — name, instructions, optional knowledge, behaviour rules — is what stays the same.</div>
+    <div class="tabpanel" id="a_gpt"><ul><li>In ChatGPT this was a <strong>Custom GPT</strong>, now a <strong>Plugin</strong>. <strong>Custom GPTs retire on 11 December 2026</strong>, and building new ones is already switched off on personal plans — so start in Plugins. Instructions carry over as a <em>skill</em>, knowledge files as <em>reference files</em>.</li><li>If you built a GPT earlier, migrate it before the cut-off; sharing settings don't carry across, so a migrated plugin starts private.</li></ul></div>
+    <div class="tabpanel" id="a_gem"><ul><li>In Gemini this was a <strong>Gem</strong>, now a <strong>Skill</strong>: name it, paste instructions, optionally add knowledge. On personal Google accounts Gems went read-only on <strong>17 November 2026</strong> and disappear on <strong>17 December 2026</strong>; existing ones convert to Skills automatically, or you can recreate them sooner.</li><li><strong>Heads-up:</strong> download any Gem knowledge files before that date — audio, video and some older Office formats don't carry across, and Skills cap uploads at 100 MB.</li></ul></div>
+    <div class="current"><div class="hd">Current as of December 2026</div>Builders and sharing options change regularly — ChatGPT and Gemini have both replaced their assistant builders this autumn (Custom GPTs → Plugins, Gems → Skills), and Copilot agent-building depends on your school's licensing. The four-part recipe — name, instructions, optional knowledge, behaviour rules — is what stays the same, whatever the badge.</div>
   </section>
 
   <section class="safety">
@@ -170,7 +170,7 @@
       <li><strong>Bake safety into the instructions</strong> — as our examples do ("never include real pupil names; replace with Pupil A").</li>
     </ul>
     <div class="swap">
-      <div class="no"><span class="tag">✗ Don't</span>Upload "Year 9 Set 2 — names, grades, SEND notes.xlsx" as the Gem's knowledge.</div>
+      <div class="no"><span class="tag">✗ Don't</span>Upload "Year 9 Set 2 — names, grades, SEND notes.xlsx" as the assistant's knowledge.</div>
       <div class="yes"><span class="tag">✓ Do</span>Upload the generic, public scheme of work; paste anonymised examples only.</div>
     </div>
     <p style="margin-bottom:0">For any assistant that genuinely needs school data, that's a Copilot/IT conversation (green shield, EDP) — not a personal-account build.</p>
